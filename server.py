@@ -1,22 +1,3 @@
-"""
-WattWise Main Server
---------------------
-Run this file to start the entire website and all backend APIs:
-    python -m uvicorn server:app --port 8000
-
-Then open: http://localhost:8000
-
-Routes connected here:
-  /                                 -> Frontend website (HTML, CSS, JS)
-  /health                           -> Server, ML, and database health check
-  /predict, /forecast-by-date,
-  /forecast-by-date-with-scenario   -> Calendar Forecast + Render ML server
-  /monthly/december                 -> December 2026 daily usage (TiDB)
-  /regional/averages                -> French regional usage averages (TiDB)
-  /peak/...                         -> Peak Butterfly appliance scheduler (TiDB)
-  /suppliers/...                    -> Electricity supplier comparison (TiDB)
-"""
-
 from pathlib import Path
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
