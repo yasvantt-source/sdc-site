@@ -1,0 +1,17 @@
+<section class="panel forecast" id="calendar-forecast">
+  <div class="heading">
+    <h2>Calendar Forecast</h2>
+    <div class="bar">
+      <label>Date<input type="date" id="f-date"></label>
+      <label>Threshold (kW)<input type="number" id="f-thr" value="2.5" step="0.1" min="0"></label>
+      <button id="f-go" type="button">Forecast</button>
+    </div>
+  </div>
+  <p id="f-msg" class="msg" role="status"></p>
+  <div id="f-kpis" class="kpis"></div>
+  <div class="chart-section">
+    <h3>24-Hour Demand</h3>
+    <div id="f-chart"></div>
+    <div id="f-legend" class="legend"></div>
+  </div>
+</section>

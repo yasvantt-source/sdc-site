@@ -1,0 +1,14 @@
+<button id="bill-tab" type="button" aria-label="Estimate electricity bill" title="Estimate electricity bill" aria-haspopup="dialog" aria-controls="bill-window">€</button>
+<dialog id="bill-window" aria-labelledby="bill-title">
+  <form method="dialog"><button aria-label="Close calculator">×</button></form>
+  <h2 id="bill-title">Electricity bill calculator</h2>
+  <p id="bill-description"></p>
+  <button id="bill-estimate" type="button" autofocus>Estimate bill</button>
+  <p id="bill-detail" role="status"></p>
+  <div id="bill-result" class="bill-total" aria-live="polite" hidden>
+    <span>Estimated December 2026 bill</span>
+    <strong id="bill-price"></strong>
+    <span id="bill-used"></span>
+  </div>
+  <p>The bill includes a fixed monthly charge of €15.86 and €0.2001 per kWh used.</p>
+</dialog>
